@@ -62,3 +62,4 @@ In this case we got a hit against the PDF data in native format but no hit again
     ===============================OMEGA===================================
     dre@debian:~/software/yextend$ 
 
+In this case we got the same hit as the straight Yara run on the PDF formatted data but we also got a rule hit with multiple counts (each at a separate offset) against the actual text from inside the PDF.
