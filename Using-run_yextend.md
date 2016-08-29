@@ -1,4 +1,4 @@
-
+run_yextend is a wrapper around yextend and its sole purpose is to output yextend results in a more visually appealing fashion. In a Linux bash terminal there is support for colored output.
 
 
 A standard yextend run looks like this:
